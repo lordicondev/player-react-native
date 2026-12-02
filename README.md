@@ -1,8 +1,12 @@
-# Lordicon React Native
+# Animated Icons for React Native & Expo | Lordicon
 
-`<LordIcon>` plays animated [Lordicon](https://lordicon.com/) icons in a React Native app: on
-iOS, Android and the web, drawn by the same engine everywhere, so an icon looks and moves the same
-on each.
+Bring professionally animated icons to your iOS, Android and web applications.
+
+The official [Lordicon](https://lordicon.com/) React Native player makes it easy to integrate, customize and control animated Lottie icons using a single <LordIcon> component.
+
+Powered by the same ThorVG rendering engine across iOS, Android and the web, it ensures consistent icon appearance and animation playback across platforms.
+
+Create expressive mobile interfaces with interactive navigation, animated buttons, toggles, loading indicators and micro-interactions that respond to your application's state.
 
 ```tsx
 import { LordIcon } from '@lordicon/react-native';
