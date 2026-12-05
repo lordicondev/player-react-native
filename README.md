@@ -18,6 +18,8 @@ import lock from './icons/lock.json';
 The sections below link to runnable examples in the [example app](example/README.md), one topic
 per screen.
 
+[Browse animated icons](https://lordicon.com/icons) · [Documentation](https://lordicon.com/docs/react-native)
+
 ## Install
 
 ```sh
