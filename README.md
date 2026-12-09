@@ -1,3 +1,10 @@
+<a href="https://lordicon.com/?utm_source=github&utm_medium=readme&utm_campaign=react-native&utm_content=repo-banner">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/lordicon-react-native-repo-dark.gif">
+        <img src=".github/assets/lordicon-react-native-repo-light.gif" width="100%" alt="Lordicon for React Native: animated icons for iOS, Android and web">
+    </picture>
+</a>
+
 # Animated Icons for React Native & Expo | Lordicon
 
 Bring professionally animated icons to your iOS, Android and web applications.
